@@ -8,8 +8,11 @@ function App() {
   function resetAll() {
     setCounter((prev) => prev.map(() => 0));
   }
+  function addCounter() {
+    setCounter((prev) => [...prev, 0]);
+  }
 
-  function handleIncreament(index) {
+  function handleIncrement(index) {
     setCounter((prev) => prev.map((val, i) => (i === index ? val + 1 : val)));
   }
   function handleDecrement(index) {
@@ -22,13 +25,15 @@ function App() {
       <h1>Counter Dashboard</h1>
       <h1>Total: {total}</h1>
 
+      <button onClick={resetAll}>Reset All</button>
+      <button onClick={addCounter}>Add Counter</button>
+
       {counter.map((value, index) => (
         <CounterCard
           key={index}
           value={value}
-          onIncrement={() => handleIncreament(index)}
+          onIncrement={() => handleIncrement(index)}
           onDecrement={() => handleDecrement(index)}
-          onReset={() => resetAll()}
         />
       ))}
     </div>

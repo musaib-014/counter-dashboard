@@ -1,0 +1,35 @@
+.counter-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  margin: 12px 0;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.counter-card h1 {
+  font-size: 24px;
+  width: 60px;
+}
+.counter-card button {
+  padding: 8px 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.counter-card button:first-of-type {
+  background-color: #4caf50;
+  color: white;
+}
+
+.counter-card button:last-of-type {
+  background-color: #f44336;
+  color: white;
+}
+.counter-card button:hover {
+  opacity: 0.85;
+}
